@@ -5,7 +5,7 @@ variable "aws_region" {
 }
 
 variable "project_name" {
-  description = "Name of the project"
+  description = "CI/CD Pipeline"
   type        = string
   default     = "ci-cd-pipeline"
 }
